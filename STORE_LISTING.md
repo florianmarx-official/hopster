@@ -7,7 +7,7 @@
 **Audience:** teens/adults, 13+. Not kids/family. Distinct from hopster.tv.  
 **Support / privacy email:** florianmarx75@gmail.com  
 **Postal address:** [ANGEBEN] (do not invent street/city)  
-**Play upload:** Florian signs and uploads the AAB from his Play developer account. Leave `PLAY_GAMES_APP_ID=0` until Games IDs exist.
+**Play upload:** Sign and upload the AAB from your Play developer account. Leave `PLAY_GAMES_APP_ID=0` until Games IDs exist.
 
 Assets in `store/`:
 

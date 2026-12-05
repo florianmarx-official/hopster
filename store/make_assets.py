@@ -1,16 +1,12 @@
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ROOT = Path(r"C:\Users\flori\source\hopster")
+ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "store"
 ART = ROOT / "hopster-art"
 FONT = ROOT / "web" / "src" / "fonts" / "Fredoka.ttf"
-SRC_ICON = Path(
-    r"C:\Users\flori\.grok\sessions\C%3A%5CWINDOWS%5Csystem32\01a0427e-bc14-7491-8c66-a42b830492ca\images\1.jpg"
-)
-SRC_BANNER = Path(
-    r"C:\Users\flori\.grok\sessions\C%3A%5CWINDOWS%5Csystem32\01a0427e-bc14-7491-8c66-a42b830492ca\images\2.jpg"
-)
+SRC_ICON = ART / "source-icon.jpg"
+SRC_BANNER = ART / "source-banner.jpg"
 SHOTS = ROOT / "dist" / "screens"
 
 STORE.mkdir(exist_ok=True)

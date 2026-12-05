@@ -46,12 +46,3 @@ Package **`com.hopster.arcade`**. Cold start signs into **Play Games v2** when `
 cd web && npm test
 ./gradlew assembleDebug
 ```
-
-
----
-## Hinweis zum GitHub-Backup (2026-12-05)
-
-Privates Backup der Quelltexte von Florian Marx. Quelle: PC: C:\Users\flori\source\hopster.
-
-Nicht enthalten (Secrets/Binärdateien): keystore.properties, local.properties, Upload-Keystore/-Zertifikat.
-Die Werte wurden entfernt oder durch `REDACTED` ersetzt; bitte vor dem Einsatz aus der lokalen Konfiguration ergänzen (siehe `.env.example`/`config.example`, falls vorhanden).

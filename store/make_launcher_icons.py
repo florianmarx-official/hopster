@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw
 
-ROOT = Path(r"C:\Users\flori\source\hopster")
+ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "store" / "icon-512.png"
 RES = ROOT / "app" / "src" / "main" / "res"
 ART = ROOT / "hopster-art"
