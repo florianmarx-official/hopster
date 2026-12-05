@@ -1,0 +1,28 @@
+Privacy policy — Hopster
+
+Controller: Florian Marx, Germany (EU).
+Email: florianmarx75@gmail.com
+Address: [ANGEBEN]
+
+1. What data?
+Hopster stores on-device: best height, style score, mute, language, guest nickname, run count.
+If you use Google Play Games (Android app only), sign-in display name / player id, leaderboard score, achievements and timestamps may be sent to Google so “Highest Flight” and achievements work.
+If you submit the web board, the game sends only display name, score and timestamp.
+
+2. No selling
+Data is not sold. No ad networks. No third-party analytics for profiling.
+
+3. Legal bases (GDPR)
+Art. 6(1)(b) (playing the game) and 6(1)(f) (abuse prevention on the board). Play Games sign-in: Art. 6(1)(a) when you sign in.
+
+4. Retention
+Local values stay until you clear app data. Online rows can be removed on request or after a reasonable period.
+
+5. Your rights
+Access, rectification, erasure, restriction, objection, portability, and complaint to a supervisory authority.
+
+6. Audience
+Hopster is an arcade climber for teens and adults (13+). It is not a kids/family product and not hopster.tv.
+
+7. Hosting
+The optional web board stores only the fields above. No Firebase. No tracking pixels.

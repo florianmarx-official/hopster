@@ -1,0 +1,12 @@
+## Copy to local.properties (already gitignored) and fill in after Play Console setup.
+sdk.dir=/opt/android-sdk
+
+# Play Games Services APP_ID is a 12-digit value from Play Games, not the store listing id.
+# Leave 0 until Games is configured. ApplicationId is com.hopster.arcade.
+# Then paste IDs into app/src/main/res/values/games-ids.xml.
+# Upload-key SHA-1 (for now): D5:28:48:9C:21:DE:86:57:7B:ED:FD:C2:4F:D1:98:C3:21:4F:07:F7
+# Play App Signing cert SHA-1 may differ — prefer the value shown in Console.
+PLAY_GAMES_APP_ID=0
+
+# Optional public HTTPS origin of the in-repo score API (no trailing slash).
+# HOPSTER_SCORE_API=https://scores.example.com

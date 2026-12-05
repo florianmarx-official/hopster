@@ -1,0 +1,28 @@
+Datenschutzerklärung — Hopster
+
+Verantwortlich: Florian Marx, Deutschland (EU).
+E-Mail: florianmarx75@gmail.com
+Anschrift: [ANGEBEN]
+
+1. Welche Daten?
+Hopster speichert lokal auf dem Gerät: beste Höhe, Stilergebnis, Ton, Sprache, Gastname, Anzahl der Flüge.
+Wenn du Google Play Games nutzt (nur Android-App), können Anmeldename/Spieler-ID, Bestenlistenwert, Erfolge und Zeitstempel an Google übermittelt werden, damit „Höchster Flug“ und Erfolge funktionieren.
+Wenn du die Web-Bestenliste nutzt, sendet das Spiel nur Anzeigename, Punktzahl und Zeitstempel an den Highscore-Dienst.
+
+2. Kein Verkauf
+Es werden keine Daten verkauft, keine Werbenetzwerke eingebunden und keine Analyse-SDKs Dritter zu Profilbildung genutzt.
+
+3. Rechtsgrundlagen (DSGVO)
+Art. 6 Abs. 1 lit. b (Spieldurchführung) und lit. f (stabiler Betrieb, Missbrauchsschutz der Tafel). Play-Games-Login: Art. 6 Abs. 1 lit. a, soweit du dich anmeldest.
+
+4. Speicherdauer
+Lokale Werte bleiben, bis du App-Daten löschst. Online-Einträge können nach angemessener Frist oder auf Anfrage entfernt werden.
+
+5. Deine Rechte
+Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit, Beschwerde bei einer Aufsichtsbehörde.
+
+6. Zielgruppe
+Hopster ist ein Arcade-Kletterer für Jugendliche und Erwachsene (ab 13 Jahren). Es ist kein Kinder- oder Familienprodukt und nicht das TV-Angebot hopster.tv.
+
+7. Hosting
+Die optionale Web-Tafel speichert nur die genannten Minimalfelder. Kein Firebase. Kein Tracking-Pixel.

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ach_federstart">Federstart</string>
+    <string name="ach_federstart_d">Erster abgeschlossener Hop.</string>
+    <string name="ach_blattwind">Blattwind</string>
+    <string name="ach_blattwind_d">Eine Moosböe genutzt.</string>
+    <string name="ach_jar">Glühwürmchen-Glas</string>
+    <string name="ach_jar_d">Ein Glühwürmchen-Glas genutzt.</string>
+    <string name="ach_mooskick">Mooskick</string>
+    <string name="ach_mooskick_d">Einen Wandtritt an Moos geschafft.</string>
+    <string name="ach_dornenpass">Dornenpass</string>
+    <string name="ach_dornenpass_d">An einer Dornenranke vorbeigekommen.</string>
+    <string name="ach_federkern">Federkern</string>
+    <string name="ach_federkern_d">150 m Höhe in einem Flug.</string>
+    <string name="ach_dauerflug">Dauerflug</string>
+    <string name="ach_dauerflug_d">400 m Höhe in einem Flug.</string>
+    <string name="ach_gipfel">Gipfelhamster</string>
+    <string name="ach_gipfel_d">800 m Höhe in einem Flug.</string>
+</resources>

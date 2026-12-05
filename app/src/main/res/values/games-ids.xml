@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_services_project_id" translatable="false">599526050239</string>
+    <string name="leaderboard_highest_climb" translatable="false">CgkIv5OmtLkREAIQAA</string>
+    <string name="achievement_federstart" translatable="false">CgkIv5OmtLkREAIQAQ</string>
+    <string name="achievement_blattwind" translatable="false">CgkIv5OmtLkREAIQAg</string>
+    <string name="achievement_jar" translatable="false">CgkIv5OmtLkREAIQAw</string>
+    <string name="achievement_mooskick" translatable="false">CgkIv5OmtLkREAIQBA</string>
+    <string name="achievement_dornenpass" translatable="false">CgkIv5OmtLkREAIQBQ</string>
+    <string name="achievement_federkern" translatable="false">CgkIv5OmtLkREAIQBg</string>
+    <string name="achievement_dauerflug" translatable="false">CgkIv5OmtLkREAIQBw</string>
+    <string name="achievement_gipfel" translatable="false">CgkIv5OmtLkREAIQCA</string>
+</resources>

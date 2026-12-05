@@ -1,0 +1,102 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+build/
+captures/
+.externalNativeBuild
+.cxx
+local.properties
+*.apk
+*.aar
+*.bin
+*.dex
+*.class
+*.log
+*.so
+*.dylib
+*.dll
+*.exe
+*.so
+*.so.*
+*.a
+*.lo
+*.la
+*.lai
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+*.la
+*.lai
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+*.la
+*.lai
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+*.la
+*.lai
+*.o
+*.obj
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Node / PWA
+node_modules/
+web/dist/
+server/scores.json
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration file (sdk path, etc)
+local.properties
+keystore.properties
+
+# Log/OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Android
+*.apk
+*.ap_
+*.aab
+!dist/*.aab
+
+# Keystore
+*.jks
+*.keystore
+
+# Proguard
+proguard/
+
+.env
+key.properties
+*credentials*.json
